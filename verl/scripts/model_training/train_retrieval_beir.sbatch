@@ -53,7 +53,6 @@ BM25_B=0.4
 # validation generation end.  and it is bascally going forever so we had to stop the run. WHy does this happen?
 BM25_NUM_THREADS=128  # Number of parallel search threads for BM25 (can be higher than CPU cores for I/O-bound tasks)
 
-export HF_TOKEN=xxx
 
 # Model Configuration
 MODEL_PATH=meta-llama/Llama-3.2-1B-Instruct

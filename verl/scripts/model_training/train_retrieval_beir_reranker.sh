@@ -36,7 +36,6 @@ BM25_NUM_THREADS=128
 # Reranker Configuration
 RETRIEVAL_REWARD_METHOD="reranker+ndcg" # Options: "ndcg" or "reranker+ndcg"
 RERANKER_PORT=8003
-export HF_TOKEN=xxx
 # Model Configuration
 MODEL_PATH=meta-llama/Llama-3.2-1B-Instruct
 BATCH_SIZE=256
